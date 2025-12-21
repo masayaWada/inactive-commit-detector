@@ -1,0 +1,7 @@
+users:
+  - platform: github
+    username: octocat
+thresholds: [7, 14, 30]
+timezone: Asia/Tokyo
+discord:
+  webhook_url: "${DISCORD_WEBHOOK_URL}"  # CI 実行時は環境変数で上書き可
